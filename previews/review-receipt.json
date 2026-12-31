@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 273216,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-epic-canberra\\dist\\showground-epic-canberra.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-epic-canberra/dist/showground-epic-canberra.10d",
     "sha256": "58666c79c5e1df91f4c192a8783bc3971e51fbcd86c9269e23e5e293254a809c"
   },
   "textures": {
