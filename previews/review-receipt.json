@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      325.5,
-      10.779999732971191,
-      325.5
+      331.981201171875,
+      10.83650016784668,
+      331.981201171875
     ],
     "bounds_min": [
-      -325.5,
-      0.0,
-      -325.5
+      -331.981201171875,
+      -0.01589583232998848,
+      -331.981201171875
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 1299.2115478515625,
+    "camera_distance": 1325.078369140625,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      5.389999866485596,
+      5.41030216217041,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 1299.2115478515625,
+    "requested_camera_distance": 1325.078369140625,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 16016,
-    "vertex_count": 8170,
+    "triangle_count": 63120,
+    "vertex_count": 31722,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 273216,
-    "path": "\\/?/<workspace>/poiesis/showground-epic-canberra/dist/showground-epic-canberra.10d",
-    "sha256": "58666c79c5e1df91f4c192a8783bc3971e51fbcd86c9269e23e5e293254a809c"
+    "bytes": 894592,
+    "path": "\\\\?\\C:\\github\\poiesis\\showground-epic-canberra\\dist\\showground-epic-canberra.10d",
+    "sha256": "fd31c8d586c87fc13402bf7d295c0bb439b54f8447057249d32b2e799e83e386"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/showground-epic-canberra.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-epic-canberra\\dist\\showground-epic-canberra.hmc",
+    "hmc_sha256": "0145057cf777701c8d8d5980f46eae523c7f21978afa44b3f3aaa33ba476a722",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 220153,
-      "camera_distance_applied": 1299.2115478515625,
-      "camera_distance_requested": 1299.2115478515625,
+      "bytes": 685241,
+      "camera_distance_applied": 1325.078369140625,
+      "camera_distance_requested": 1325.078369140625,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        5.389999866485596,
+        5.41030216217041,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "a55c3c6366c901c6f0d26d7c1174abad977a3c4bff2ccfb55e69bcb18c00192b",
-      "width": 2048
+      "height": 768,
+      "sha256": "739cfb7314dcec1360d4068ddee24a3a3757e8197df8e83b22206f50f168c804",
+      "width": 768
     },
     {
-      "bytes": 145328,
-      "camera_distance_applied": 1299.2115478515625,
-      "camera_distance_requested": 1299.2115478515625,
+      "bytes": 671062,
+      "camera_distance_applied": 1325.078369140625,
+      "camera_distance_requested": 1325.078369140625,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        5.389999866485596,
+        5.41030216217041,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "2396461227a82b460e1565963e6143472fd51e5fda3faae8b609efdb283b39d5",
-      "width": 2048
+      "height": 768,
+      "sha256": "34d81f3e23af1a374e0e8a922391e89452d260a53a240c30ab81f98207a83005",
+      "width": 768
     },
     {
-      "bytes": 147095,
-      "camera_distance_applied": 1299.2115478515625,
-      "camera_distance_requested": 1299.2115478515625,
+      "bytes": 672077,
+      "camera_distance_applied": 1325.078369140625,
+      "camera_distance_requested": 1325.078369140625,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        5.389999866485596,
+        5.41030216217041,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "a2f4e5de4bf94e0461ab2072dfef91e0a109894f604d815ab3f5559264c0ed10",
-      "width": 2048
+      "height": 768,
+      "sha256": "9029d0c6c117808272b231c0aa056df9a2f19dc5b1bfcf51c06cef27c6669ed7",
+      "width": 768
     }
   ]
 }
