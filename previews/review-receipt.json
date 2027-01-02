@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 894592,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-epic-canberra\\dist\\showground-epic-canberra.10d",
+    "path": "showground-epic-canberra/dist/showground-epic-canberra.10d",
     "sha256": "fd31c8d586c87fc13402bf7d295c0bb439b54f8447057249d32b2e799e83e386"
   },
   "textures": {
     "asset_key": "outputs/showground-epic-canberra.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-epic-canberra\\dist\\showground-epic-canberra.hmc",
+    "hmc_path": "showground-epic-canberra/dist/showground-epic-canberra.hmc",
     "hmc_sha256": "0145057cf777701c8d8d5980f46eae523c7f21978afa44b3f3aaa33ba476a722",
     "requested": 0,
     "resident": 0
